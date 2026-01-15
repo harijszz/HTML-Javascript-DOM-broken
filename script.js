@@ -82,5 +82,12 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   });
 
+  addTaskButton.addEventListener("click", handleClick);
+
+  function handleClick(){
+    if (event.target == addTaskButton){
+      addTask();
+    }
+  }
   loadTasks();
 });
